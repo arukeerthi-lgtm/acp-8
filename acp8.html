@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deva Information Store</title>
+</head>
+<body>
+    <h2>Deva's Information</h2>
+    <p id="output"></p>
+    <script>
+        function storeInfo() {
+            let name = arguments[0];
+            let age = arguments[1];
+            let city = arguments[2];
+            let favColors = ["Blue", "Black", "Purple", "Maroon"];
+
+            let result = "Name: " + name + "<br>" +
+                "Age: " + age + "<br>" +
+                "City: " + city + "<br>" +
+                "Favourite Colours: " + favColors.join(", ");
+
+            document.getElementById("output").innerHTML = result;
+        }
+        storeInfo("Deva", 13, "Madurai");
+    </script>
+
+</body>
+</html>
